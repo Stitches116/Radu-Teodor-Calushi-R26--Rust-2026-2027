@@ -1,0 +1,3 @@
+Server started
+Connection error
+Everything works

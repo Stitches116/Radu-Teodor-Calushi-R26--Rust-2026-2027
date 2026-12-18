@@ -1,0 +1,4 @@
+Hello Rust
+This is an error
+Rust is very interesting
+Another error occurred
